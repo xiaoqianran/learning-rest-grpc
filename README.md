@@ -2,6 +2,7 @@
 
 交互式中文 REST / gRPC 教程：课程 + 测验 + 进度 + HTTP 演练场 + REST 工坊。
 
+**在线访问：** [https://xiaoqianran.github.io/learning-rest-grpc/](https://xiaoqianran.github.io/learning-rest-grpc/)  
 **仓库：** [https://github.com/xiaoqianran/learning-rest-grpc](https://github.com/xiaoqianran/learning-rest-grpc)
 
 > 姊妹项目：[learning-vue3](https://github.com/xiaoqianran/learning-vue3)
@@ -91,3 +92,10 @@ npm run typecheck    # TypeScript
 ## 部署
 
 推送到 `main` 后，Actions 工作流 **Deploy to GitHub Pages** 会构建并发布。
+
+
+## GitHub Pages
+
+- 部署方式：GitHub Actions 工作流 `Deploy to GitHub Pages`（`push` 到 `main` 或手动 `workflow_dispatch`）
+- Pages 源：**GitHub Actions**
+- 站点：https://xiaoqianran.github.io/learning-rest-grpc/
