@@ -1,0 +1,21 @@
+# learning-rest-grpc
+
+Interactive Chinese course for REST and gRPC.
+
+## Paths
+- / lesson catalog
+- /lesson/:slug lessons
+- /playground HTTP request builder (MSW)
+- /studio REST workshop quests
+- /docs official docs map
+- /cheatsheet quick reference
+- /hub progress hub
+- /lab quiz lab
+- /mistakes wrong answers
+- /certificate certificate
+
+## Demo account
+- demo@api.dev / password123
+
+## Core tracks
+HTTP 基础, REST 设计, REST 实战, gRPC 入门, gRPC 进阶, 工程化
