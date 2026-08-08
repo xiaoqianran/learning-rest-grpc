@@ -52,5 +52,5 @@ export const MANIFEST_META = {
   total: 41,
   courseApprox: 41,
   referenceApprox: 5,
-  generatedAt: "2026-08-08T20:11:54.055Z",
+  generatedAt: "2026-08-08T20:13:00.216Z",
 } as const;

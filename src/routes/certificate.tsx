@@ -49,7 +49,7 @@ function CertificatePage() {
                 <div className="flex justify-between text-xs">
                   <span className="text-muted">
                     {trackLabel(t)}
-                    {t === "官网对齐" ? " · 可选" : ""}
+                    {t === "对照补全" ? " · 可选" : ""}
                   </span>
                   <span className="font-mono text-subtle">
                     掌握 {mast}/{list.length} · 完成 {done}
